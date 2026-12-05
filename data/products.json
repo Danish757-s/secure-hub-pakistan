@@ -100,5 +100,26 @@
     "price": 7500,
     "image": "",
     "featured": false
-  } 
+  },
+
+    {
+    "id": "imou-ranger2-5mp",
+    "name": "Ranger 2 5MP Pan & Tilt Camera",
+    "brand": "IMOU",
+    "model": "Ranger 2 (5MP)",
+    "category": "ptz-cameras",
+    "price": 12000,
+    "image": "",
+    "featured": false
+  },
+    {
+    "id": "imou-cruiser-sc-3mp",
+    "name": "Cruiser SC 3MP Pan & Tilt Camera",
+    "brand": "IMOU",
+    "model": "Cruiser SC (3MP)",
+    "category": "ptz-cameras",
+    "price": 14500,
+    "image": "",
+    "featured": false
+  },
 ]
