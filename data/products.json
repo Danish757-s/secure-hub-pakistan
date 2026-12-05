@@ -89,5 +89,16 @@
     "price": 5000,
     "image": "assets/images/products/hik-16dot-exlpf.png",
     "featured": false
-  }
+  },
+
+  {
+    "id": "imou-ranger2-2mp",
+    "name": "Ranger 2 2MP Pan & Tilt Camera",
+    "brand": "IMOU",
+    "model": "Ranger 2 (2MP)",
+    "category": "ptz-cameras",
+    "price": 7500,
+    "image": "",
+    "featured": false
+  } 
 ]
