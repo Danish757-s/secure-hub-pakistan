@@ -79,4 +79,15 @@
     "image": "",
     "featured": true
   }
+
+  {
+    "id": "hik-16dot-exlpf",
+    "name": "2MP Color Camera",
+    "brand": "Hikvision",
+    "model": "16dot-Exlpf",
+    "category": "analog-cameras",
+    "price": 5000,
+    "image": "",
+    "featured": false
+  }
 ]

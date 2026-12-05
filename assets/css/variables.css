@@ -1,14 +1,14 @@
 :root {
-  /* Colors */
-  --color-bg: #0B1220;
-  --color-surface: #101A2E;
-  --color-surface-light: #16223B;
-  --color-text: #E8EDF4;
-  --color-text-muted: #8B96A8;
+   /* Colors */
+  --color-bg: #FFFFFF;
+  --color-surface: #F3F6FA;
+  --color-surface-light: #E8EDF4;
+  --color-text: #0B1220;
+  --color-text-muted: #5B6577;
   --color-accent: #FF6B35;      /* CTA / warm alert */
-  --color-accent-hover: #FF7F52;
-  --color-signal: #00C2D1;      /* tech / status cyan */
-  --color-border: #1F2C47;
+  --color-accent-hover: #E8561F;
+  --color-signal: #00838F;      /* tech / status teal (darker for white bg) */
+  --color-border: #DDE3EC;
 
   /* Type */
   --font-display: 'Space Grotesk', sans-serif;
