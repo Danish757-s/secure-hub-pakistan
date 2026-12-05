@@ -13,3 +13,16 @@
 // Auto-update footer copyright year
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
+// Mobile menu toggle
+(function () {
+  var toggle = document.getElementById("navToggle");
+  var links = document.getElementById("navLinks");
+  if (!toggle || !links) return;
+  toggle.addEventListener("click", function () {
+    var open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+  });
+  links.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () { links.classList.remove("open"); });
+  });
+})();
